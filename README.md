@@ -6,6 +6,16 @@ Online storefront and admin panel for a drinks delivery service in Juba, South S
 the menu, build a cart and check out; the order is saved and handed off to the shop on WhatsApp, which
 is how most customers there already order.
 
+## Screenshots
+
+| Menu by category | Cart |
+|---|---|
+| ![Category tiles](docs/screenshots/home.jpg) | ![Cart drawer](docs/screenshots/cart.jpg) |
+| **Product cards with in-card stepper** | **Checkout** |
+| ![Product cards](docs/screenshots/menu.jpg) | ![Checkout](docs/screenshots/checkout.jpg) |
+
+<p align="center"><img src="docs/screenshots/age-gate.jpg" alt="Age gate" width="49%"></p>
+
 ## Features
 
 **Shop**
@@ -14,7 +24,7 @@ is how most customers there already order.
 - Checkout that saves the order and opens a pre-filled WhatsApp message (`KG-<number>`)
 - Optional customer accounts with order history
 - Age gate (18+) before the menu is shown
-- Prices in SSP with a note on USD
+- Currency and price note set by the shop in admin (SSP by default; the live shop uses ksh)
 
 **Admin**
 - Password sign-in with server-side sessions
