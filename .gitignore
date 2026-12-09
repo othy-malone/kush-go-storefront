@@ -1,0 +1,20 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets: every .env file except the documented example
+.env
+.env.*
+!.env.example
+
+# Generated Prisma client (npm install regenerates it)
+src/generated
+
+# Uploaded photos, logs and database backups never go in git
+storage/
+logs/
+*.dump
+*.sql.gz
+backups/

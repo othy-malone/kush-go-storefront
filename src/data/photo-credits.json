@@ -1,0 +1,867 @@
+{
+  "/uploads/photo-johnnie-walker-black-label.jpg": {
+    "author": "Iceman7840",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Johnnie_Walker_Black_Label.jpg"
+  },
+  "/uploads/photo-johnnie-walker-red-label.jpg": {
+    "author": "Indrajit Das",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Johnnie_Walker_Red_Label_Blended_Scotch_Whisky_01.jpg"
+  },
+  "/uploads/photo-jameson-irish-whiskey.jpg": {
+    "author": "Datenralfi",
+    "license": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Jameson_Irish_Whiskey.JPG"
+  },
+  "/uploads/photo-johnnie-walker-double-black.jpg": {
+    "author": "Iceman7840",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:JW_Double_Black.jpg"
+  },
+  "/uploads/photo-johnnie-walker-gold-label-reserve.jpg": {
+    "author": "Iceman7840",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Johnnie_Walker_Gold_Label_Reserve.jpg"
+  },
+  "/uploads/photo-johnnie-walker-blue-label.jpg": {
+    "author": "User:Mattes",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Johnnie_Walker_-_Blue_label.JPG"
+  },
+  "/uploads/photo-chivas-regal-12-year.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/0080432400432"
+  },
+  "/uploads/photo-jack-daniel-s-old-no-7.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/5099873089798"
+  },
+  "/uploads/photo-jim-beam-bourbon.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/0080686002130"
+  },
+  "/uploads/photo-monkey-shoulder.jpg": {
+    "author": "DYVER",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monkey_Shoulder_Whisky.jpg"
+  },
+  "/uploads/photo-ballantine-s-finest.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/5000299606070"
+  },
+  "/uploads/photo-famous-grouse.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/0144521275018"
+  },
+  "/uploads/photo-grant-s-triple-wood.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/5010327250007"
+  },
+  "/uploads/photo-vat-69.jpg": {
+    "author": "BuddhikaW88",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vat_69.jpg"
+  },
+  "/uploads/photo-smirnoff-red.jpg": {
+    "author": "Ashley Pomeroy",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Smirnoff_Red_Label_8213.jpg"
+  },
+  "/uploads/photo-absolut-vodka.jpg": {
+    "author": "Indrajit Das",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Absolut_Vodka_01.jpg"
+  },
+  "/uploads/photo-skyy-vodka.jpg": {
+    "author": "Original uploader was Cburnett at en.wikipedia",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:SkyyVodka750ml.jpg"
+  },
+  "/uploads/photo-ketel-one.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/0085156515417"
+  },
+  "/uploads/photo-grey-goose.jpg": {
+    "author": "Indrajit Das",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grey_Goose_Original_Vodka_01.tif"
+  },
+  "/uploads/photo-belvedere.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/0087116069688"
+  },
+  "/uploads/photo-gordon-s-london-dry-gin.jpg": {
+    "author": "AxelHH",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gordons_London_Dry_Gin_im_Regal.jpg"
+  },
+  "/uploads/photo-gordon-s-pink-gin.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/5000289929417"
+  },
+  "/uploads/photo-gilbey-s-gin.jpg": {
+    "author": "S-alfeyev",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gilbey%27s_Gin.jpg"
+  },
+  "/uploads/photo-tanqueray-london-dry.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/5000281015248"
+  },
+  "/uploads/photo-bombay-sapphire.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/7640175740030"
+  },
+  "/uploads/photo-beefeater-london-dry.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/5000329002193"
+  },
+  "/uploads/photo-hendrick-s-gin.jpg": {
+    "author": "myself",
+    "license": "CC BY-SA 2.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Gin_Hendricks.jpg"
+  },
+  "/uploads/photo-tusker-lager.jpg": {
+    "author": "The Voice of Hassocks",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Tusker_Beer.jpg"
+  },
+  "/uploads/photo-nile-special.jpg": {
+    "author": "Floydcommatyke",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nile_Special_Beer.jpg"
+  },
+  "/uploads/photo-guinness-foreign-extra-stout.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/0083820181104"
+  },
+  "/uploads/photo-heineken.jpg": {
+    "author": "Hawyih",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Heineken_lager_beer_made_in_China.jpg"
+  },
+  "/uploads/photo-castle-lager.jpg": {
+    "author": "CastleLager",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castle_Lager_South_Africa.png"
+  },
+  "/uploads/photo-budweiser.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/01812620"
+  },
+  "/uploads/photo-corona-extra.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/5014379014457"
+  },
+  "/uploads/photo-desperados.jpg": {
+    "author": "Pansebert",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Desperados_(Anheuser-Busch_InBev).jpg"
+  },
+  "/uploads/photo-savanna-dry-cider.jpg": {
+    "author": "Distell",
+    "license": "CC BY 3.0 nl",
+    "page": "https://commons.wikimedia.org/wiki/File:Savanna_Intl_Bottle.jpg"
+  },
+  "/uploads/photo-smirnoff-ice.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/5410316992091"
+  },
+  "/uploads/photo-casillero-del-diablo-cabernet-sauvignon.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/0082734001096"
+  },
+  "/uploads/photo-martini-asti.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/0011034500077"
+  },
+  "/uploads/photo-moet-chandon-brut-imperial.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/3185370000335"
+  },
+  "/uploads/photo-jose-cuervo-especial-gold.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/0811538010764"
+  },
+  "/uploads/photo-patron-silver.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/0721733000210"
+  },
+  "/uploads/photo-don-julio-blanco.jpg": {
+    "author": "Indrajit Das",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Don_Julio_Blanco_Tequila_01.tif"
+  },
+  "/uploads/photo-captain-morgan-spiced-gold.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/5000281025346"
+  },
+  "/uploads/photo-bacardi-carta-blanca.jpg": {
+    "author": "Indrajit Das",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bacardi_Carta_Blanca_Rum_01.jpg"
+  },
+  "/uploads/photo-havana-club-3-year.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/8501110080231"
+  },
+  "/uploads/photo-old-monk.jpg": {
+    "author": "Pinakpani",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Monk_Rum.jpg"
+  },
+  "/uploads/photo-malibu-coconut.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/0089540449012"
+  },
+  "/uploads/photo-kenya-cane.jpg": {
+    "author": "Numberhuan",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kenya_Cane.png"
+  },
+  "/uploads/photo-st-remy-vsop.jpg": {
+    "author": "Indrajit Das",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Remy%E2%80%99s_VSOP_Brandy_03.tif"
+  },
+  "/uploads/photo-coca-cola.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/3948764012273"
+  },
+  "/uploads/photo-coca-cola-zero.jpg": {
+    "author": "Jorge Barrios",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Coca_Cola_Zero_02.jpg"
+  },
+  "/uploads/photo-fanta-orange.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/8888002086473"
+  },
+  "/uploads/photo-sprite.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/8901764032905"
+  },
+  "/uploads/photo-schweppes-tonic-water.jpg": {
+    "author": "Reedy",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schweppes_Indian_Tonic_Water_(front_laying_down).jpg"
+  },
+  "/uploads/photo-schweppes-soda-water.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/5449000096098"
+  },
+  "/uploads/photo-schweppes-ginger-ale.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/16767037"
+  },
+  "/uploads/photo-stoney-tangawizi.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/5449000257420"
+  },
+  "/uploads/photo-red-bull.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/0611269818994"
+  },
+  "/uploads/photo-monster-energy.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/9342866000888"
+  },
+  "/uploads/photo-predator-energy.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/5060608745012"
+  },
+  "/uploads/photo-drinking-water.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/0049000026573"
+  },
+  "/uploads/photo-ice-cubes.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/5060418210243"
+  },
+  "/uploads/photo-disposable-cups.jpg": {
+    "author": "Lenny Maidana created this photo. Vitor Perrut (MiloFriburguense) edited this photo! :)",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Party_red_plastic_cup.png"
+  },
+  "/uploads/photo-fresh-lemons.jpg": {
+    "author": "André Karwath aka Aka",
+    "license": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Lemon.jpg"
+  },
+  "/uploads/photo-roasted-peanuts.jpg": {
+    "author": "Sanjay Acharya",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roasted_Peanuts_with_shell.jpg"
+  },
+  "/uploads/photo-pringles-original.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/0038000232169"
+  },
+  "/uploads/photo-hennessy-vs.jpg": {
+    "author": "Jacek Halicki",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2023_Hennessy_V.S._Cognac.jpg"
+  },
+  "/uploads/photo-hennessy-vsop.jpg": {
+    "author": "Sultancillo",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hennessy_VSOP.jpg"
+  },
+  "/uploads/photo-hennessy-xo.jpg": {
+    "author": "Dmitrij Rodionov",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hennesy_XO_close.jpg"
+  },
+  "/uploads/photo-remy-martin-vsop.jpg": {
+    "author": "SKopp",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:R%C3%A9my_Martin_VSOP.jpg"
+  },
+  "/uploads/photo-remy-martin-xo.jpg": {
+    "author": "Nigab Pressbilder",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:80101_R%C3%A9my_Martin_XO_Excellence_(13262041704)_(2).jpg"
+  },
+  "/uploads/photo-martell-vs.jpg": {
+    "author": "User:Katya meow",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Martell_Vs.jpg"
+  },
+  "/uploads/photo-martell-vsop.jpg": {
+    "author": "User:Katya meow",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Martell_Vsop.jpg"
+  },
+  "/uploads/photo-courvoisier-vs.jpg": {
+    "author": "Ivana wiki",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CV_VS_B_L.jpg"
+  },
+  "/uploads/photo-courvoisier-vsop.jpg": {
+    "author": "Ivana wiki",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CV_VSOP_70_B_L.jpg"
+  },
+  "/uploads/photo-glenfiddich-12-year.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/4008958201773"
+  },
+  "/uploads/photo-j-b-rare.jpg": {
+    "author": "Nicholas Gemini",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:J%26B.jpg"
+  },
+  "/uploads/photo-jose-cuervo-especial-silver.jpg": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0",
+    "page": "https://world.openfoodfacts.org/product/0811538010771"
+  },
+  "/categories/whisky.webp": {
+    "author": "Pawel Kadysz",
+    "license": "CC0",
+    "page": "https://stocksnap.io/photo/glass-whisky-K50LXRLSM0"
+  },
+  "/categories/vodka.webp": {
+    "author": "Benjamin Voros",
+    "license": "CC0",
+    "page": "https://stocksnap.io/photo/beverage-cold-T1TWSZUXLW"
+  },
+  "/categories/gin.webp": {
+    "author": "Toni Cuenca",
+    "license": "CC0",
+    "page": "https://stocksnap.io/photo/cocktail-glass-PAWENRFMUL"
+  },
+  "/categories/beer.webp": {
+    "author": "Martin Vorel",
+    "license": "CC0",
+    "page": "https://stocksnap.io/photo/beer-pint-WPER6NCX1U"
+  },
+  "/categories/wine.webp": {
+    "author": "Markus Spiske",
+    "license": "CC0",
+    "page": "https://stocksnap.io/photo/wine-bottles-YO2USSKK2K"
+  },
+  "/categories/tequila.webp": {
+    "author": "rawpixel",
+    "license": "CC0",
+    "page": "https://www.rawpixel.com/image/5940969/free-public-domain-cc0-photo"
+  },
+  "/categories/rum.webp": {
+    "author": "rawpixel",
+    "license": "CC0",
+    "page": "https://www.rawpixel.com/image/5946212/free-public-domain-cc0-photo"
+  },
+  "/categories/brandy.webp": {
+    "author": "rawpixel",
+    "license": "CC0",
+    "page": "https://www.rawpixel.com/image/6041869/glass-brandy-free-public-domain-cc0-photo"
+  },
+  "/categories/cognac.webp": {
+    "author": "Jens Mahnke",
+    "license": "CC0",
+    "page": "https://stocksnap.io/photo/bottle-brandy-VZM2RT6AF3"
+  },
+  "/categories/champagne.webp": {
+    "author": "rawpixel",
+    "license": "CC0",
+    "page": "https://www.rawpixel.com/image/5926908/photo-image-new-year-public-domain-hand"
+  },
+  "/categories/liqueur.webp": {
+    "author": "rawpixel",
+    "license": "CC0",
+    "page": "https://www.rawpixel.com/image/5960055/free-public-domain-cc0-photo"
+  },
+  "/categories/soft-drinks.webp": {
+    "author": "mdburnette",
+    "license": "CC0",
+    "page": "https://wordpress.org/photos/photo/1626201895/"
+  },
+  "/categories/extras.webp": {
+    "author": "Tim Sullivan",
+    "license": "CC0",
+    "page": "https://stocksnap.io/photo/bottles-bucket-JSPZC5TUQR"
+  },
+  "/categories/smokes.webp": {
+    "author": "rawpixel",
+    "license": "CC0",
+    "page": "https://www.rawpixel.com/image/5922599/photo-image-public-domain-smoke-free"
+  },
+  "/categories/nicotine-pouches.webp": {
+    "author": "Titanas",
+    "license": "CC BY-SA 2.0",
+    "page": "https://www.flickr.com/photos/96437548@N00/2814526942"
+  },
+  "/categories/vapes.webp": {
+    "author": "rawpixel",
+    "license": "CC0",
+    "page": "https://www.rawpixel.com/image/5969730/vaping-tank"
+  },
+  "/uploads/cut-absolut-vodka.webp": {
+    "author": "Indrajit Das",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Absolut_Vodka_01.jpg"
+  },
+  "/uploads/cut-bacardi-carta-blanca.webp": {
+    "author": "Indrajit Das",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Bacardi_Carta_Blanca_Rum_01.jpg"
+  },
+  "/uploads/cut-ballantine-s-finest.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/5000299606070"
+  },
+  "/uploads/cut-beefeater-london-dry.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/5000329002193"
+  },
+  "/uploads/cut-bombay-sapphire.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/7640175740030"
+  },
+  "/uploads/cut-captain-morgan-spiced-gold.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/5000281025346"
+  },
+  "/uploads/cut-castle-lager.webp": {
+    "author": "CastleLager",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Castle_Lager_South_Africa.png"
+  },
+  "/uploads/cut-coca-cola-zero.webp": {
+    "author": "Jorge Barrios",
+    "license": "Public domain, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Coca_Cola_Zero_02.jpg"
+  },
+  "/uploads/cut-coca-cola.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/3948764012273"
+  },
+  "/uploads/cut-corona-extra.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/5014379014457"
+  },
+  "/uploads/cut-courvoisier-vs.webp": {
+    "author": "Ivana wiki",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:CV_VS_B_L.jpg"
+  },
+  "/uploads/cut-courvoisier-vsop.webp": {
+    "author": "Ivana wiki",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:CV_VSOP_70_B_L.jpg"
+  },
+  "/uploads/cut-desperados.webp": {
+    "author": "Pansebert",
+    "license": "CC0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Desperados_(Anheuser-Busch_InBev).jpg"
+  },
+  "/uploads/cut-disposable-cups.webp": {
+    "author": "Lenny Maidana created this photo. Vitor Perrut (MiloFriburguense) edited this photo! :)",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Party_red_plastic_cup.png"
+  },
+  "/uploads/cut-don-julio-blanco.webp": {
+    "author": "Indrajit Das",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Don_Julio_Blanco_Tequila_01.tif"
+  },
+  "/uploads/cut-famous-grouse.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/0144521275018"
+  },
+  "/uploads/cut-fanta-orange.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/8888002086473"
+  },
+  "/uploads/cut-fresh-lemons.webp": {
+    "author": "André Karwath aka Aka",
+    "license": "CC BY-SA 2.5, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Lemon.jpg"
+  },
+  "/uploads/cut-gilbey-s-gin.webp": {
+    "author": "S-alfeyev",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Gilbey%27s_Gin.jpg"
+  },
+  "/uploads/cut-glenfiddich-12-year.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/4008958201773"
+  },
+  "/uploads/cut-gordon-s-london-dry-gin.webp": {
+    "author": "AxelHH",
+    "license": "CC BY 3.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Gordons_London_Dry_Gin_im_Regal.jpg"
+  },
+  "/uploads/cut-gordon-s-pink-gin.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/5000289929417"
+  },
+  "/uploads/cut-grant-s-triple-wood.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/5010327250007"
+  },
+  "/uploads/cut-grey-goose.webp": {
+    "author": "Indrajit Das",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Grey_Goose_Original_Vodka_01.tif"
+  },
+  "/uploads/cut-guinness-foreign-extra-stout.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/0083820181104"
+  },
+  "/uploads/cut-havana-club-3-year.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/8501110080231"
+  },
+  "/uploads/cut-heineken.webp": {
+    "author": "Hawyih",
+    "license": "Public domain, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Heineken_lager_beer_made_in_China.jpg"
+  },
+  "/uploads/cut-hendrick-s-gin.webp": {
+    "author": "myself",
+    "license": "CC BY-SA 2.0 de, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Gin_Hendricks.jpg"
+  },
+  "/uploads/cut-hennessy-vs.webp": {
+    "author": "Jacek Halicki",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:2023_Hennessy_V.S._Cognac.jpg"
+  },
+  "/uploads/cut-hennessy-vsop.webp": {
+    "author": "Sultancillo",
+    "license": "CC BY-SA 2.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Hennessy_VSOP.jpg"
+  },
+  "/uploads/cut-hennessy-xo.webp": {
+    "author": "Dmitrij Rodionov",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Hennesy_XO_close.jpg"
+  },
+  "/uploads/cut-j-b-rare.webp": {
+    "author": "Nicholas Gemini",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:J%26B.jpg"
+  },
+  "/uploads/cut-jack-daniel-s-old-no-7.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/5099873089798"
+  },
+  "/uploads/cut-jameson-irish-whiskey.webp": {
+    "author": "Datenralfi",
+    "license": "CC BY-SA 3.0 de, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Jameson_Irish_Whiskey.JPG"
+  },
+  "/uploads/cut-jim-beam-bourbon.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/0080686002130"
+  },
+  "/uploads/cut-johnnie-walker-black-label.webp": {
+    "author": "Iceman7840",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Johnnie_Walker_Black_Label.jpg"
+  },
+  "/uploads/cut-johnnie-walker-blue-label.webp": {
+    "author": "User:Mattes",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Johnnie_Walker_-_Blue_label.JPG"
+  },
+  "/uploads/cut-johnnie-walker-double-black.webp": {
+    "author": "Iceman7840",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:JW_Double_Black.jpg"
+  },
+  "/uploads/cut-johnnie-walker-gold-label-reserve.webp": {
+    "author": "Iceman7840",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Johnnie_Walker_Gold_Label_Reserve.jpg"
+  },
+  "/uploads/cut-johnnie-walker-red-label.webp": {
+    "author": "Indrajit Das",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Johnnie_Walker_Red_Label_Blended_Scotch_Whisky_01.jpg"
+  },
+  "/uploads/cut-jose-cuervo-especial-gold.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/0811538010764"
+  },
+  "/uploads/cut-jose-cuervo-especial-silver.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/0811538010771"
+  },
+  "/uploads/cut-kenya-cane.webp": {
+    "author": "Numberhuan",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Kenya_Cane.png"
+  },
+  "/uploads/cut-malibu-coconut.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/0089540449012"
+  },
+  "/uploads/cut-martell-vs.webp": {
+    "author": "User:Katya meow",
+    "license": "CC0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Martell_Vs.jpg"
+  },
+  "/uploads/cut-martell-vsop.webp": {
+    "author": "User:Katya meow",
+    "license": "CC0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Martell_Vsop.jpg"
+  },
+  "/uploads/cut-martini-asti.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/0011034500077"
+  },
+  "/uploads/cut-moet-chandon-brut-imperial.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/3185370000335"
+  },
+  "/uploads/cut-monkey-shoulder.webp": {
+    "author": "DYVER",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Monkey_Shoulder_Whisky.jpg"
+  },
+  "/uploads/cut-monster-energy.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/9342866000888"
+  },
+  "/uploads/cut-nile-special.webp": {
+    "author": "Floydcommatyke",
+    "license": "CC0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Nile_Special_Beer.jpg"
+  },
+  "/uploads/cut-old-monk.webp": {
+    "author": "Pinakpani",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Monk_Rum.jpg"
+  },
+  "/uploads/cut-patron-silver.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/0721733000210"
+  },
+  "/uploads/cut-predator-energy.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/5060608745012"
+  },
+  "/uploads/cut-pringles-original.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/0038000232169"
+  },
+  "/uploads/cut-red-bull.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/0611269818994"
+  },
+  "/uploads/cut-remy-martin-vsop.webp": {
+    "author": "SKopp",
+    "license": "CC BY 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:R%C3%A9my_Martin_VSOP.jpg"
+  },
+  "/uploads/cut-remy-martin-xo.webp": {
+    "author": "Nigab Pressbilder",
+    "license": "CC BY 2.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:80101_R%C3%A9my_Martin_XO_Excellence_(13262041704)_(2).jpg"
+  },
+  "/uploads/cut-roasted-peanuts.webp": {
+    "author": "Sanjay Acharya",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Roasted_Peanuts_with_shell.jpg"
+  },
+  "/uploads/cut-savanna-dry-cider.webp": {
+    "author": "Distell",
+    "license": "CC BY 3.0 nl, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Savanna_Intl_Bottle.jpg"
+  },
+  "/uploads/cut-schweppes-ginger-ale.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/16767037"
+  },
+  "/uploads/cut-schweppes-soda-water.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/5449000096098"
+  },
+  "/uploads/cut-schweppes-tonic-water.webp": {
+    "author": "Reedy",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Schweppes_Indian_Tonic_Water_(front_laying_down).jpg"
+  },
+  "/uploads/cut-skyy-vodka.webp": {
+    "author": "Original uploader was Cburnett at en.wikipedia",
+    "license": "Public domain, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:SkyyVodka750ml.jpg"
+  },
+  "/uploads/cut-smirnoff-red.webp": {
+    "author": "Ashley Pomeroy",
+    "license": "CC BY 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Smirnoff_Red_Label_8213.jpg"
+  },
+  "/uploads/cut-sprite.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/8901764032905"
+  },
+  "/uploads/cut-st-remy-vsop.webp": {
+    "author": "Indrajit Das",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Remy%E2%80%99s_VSOP_Brandy_03.tif"
+  },
+  "/uploads/cut-stoney-tangawizi.webp": {
+    "author": "Open Food Facts contributors",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://world.openfoodfacts.org/product/5449000257420"
+  },
+  "/uploads/cut-tusker-lager.webp": {
+    "author": "The Voice of Hassocks",
+    "license": "Public domain, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Tusker_Beer.jpg"
+  },
+  "/uploads/cut-vat-69.webp": {
+    "author": "BuddhikaW88",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Vat_69.jpg"
+  },
+  "/uploads/cut-tanqueray-london-dry.webp": {
+    "author": "Bruce The Deus",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanqueray_bottle_Gin.png"
+  },
+  "/uploads/cut-chivas-regal-12-year.webp": {
+    "author": "Keeezawa",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Chivas_regal_12yo.jpg"
+  },
+  "/uploads/cut-casillero-del-diablo-cabernet-sauvignon.webp": {
+    "author": "Mick Stpehenson (mikaul)",
+    "license": "CC BY-SA 3.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:8062carmenere.jpg"
+  },
+  "/uploads/cut-budweiser.webp": {
+    "author": "Bavaria",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Botella-de-budweiser-cerveza-colombiana.png"
+  },
+  "/uploads/cut-smirnoff-ice.webp": {
+    "author": "Myke2020",
+    "license": "Public domain, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Smirnoff-ice-7126.JPG"
+  },
+  "/uploads/cut-drinking-water.webp": {
+    "author": "James Tamim",
+    "license": "CC BY-SA 4.0, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Evian_Bottle.jpg"
+  },
+  "/uploads/cut-ice-cubes.webp": {
+    "author": "Darren Hester",
+    "license": "CC BY-SA 2.5, background removed",
+    "page": "https://commons.wikimedia.org/wiki/File:Ice_cubes_openphoto.jpg"
+  },
+  "/uploads/cut-belvedere.webp": {
+    "author": "Fareham Wine",
+    "license": "CC BY 2.0, background removed",
+    "page": "https://www.flickr.com/photos/62243473@N05/13486841774"
+  }
+}

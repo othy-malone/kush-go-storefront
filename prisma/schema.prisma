@@ -1,0 +1,149 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Category {
+  id        String    @id @default(cuid())
+  slug      String    @unique
+  name      String
+  sortOrder Int       @default(0)
+  active    Boolean   @default(true)
+  /// Public path of an uploaded photo for the home-page tile and category banner. Empty = name only.
+  image     String    @default("")
+  products  Product[]
+}
+
+model Product {
+  id          String    @id @default(cuid())
+  slug        String    @unique
+  categoryId  String
+  category    Category  @relation(fields: [categoryId], references: [id])
+  name        String
+  description String    @default("")
+  /// Shown as a badge, e.g. "40% ABV". Empty = no badge.
+  abv         String    @default("")
+  /// Public path of an uploaded photo. Empty = drawn bottle placeholder.
+  image       String    @default("")
+  active      Boolean   @default(true)
+  sortOrder   Int       @default(0)
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+  variants    Variant[]
+
+  @@index([categoryId, sortOrder])
+}
+
+/// A size of a product, e.g. "750 ml" at SSP 62,000.
+model Variant {
+  id        String  @id @default(cuid())
+  productId String
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  label     String
+  price     Int
+  inStock   Boolean @default(true)
+  sortOrder Int     @default(0)
+
+  @@index([productId, sortOrder])
+}
+
+enum OrderStatus {
+  NEW
+  CONFIRMED
+  OUT_FOR_DELIVERY
+  DELIVERED
+  CANCELLED
+}
+
+model Order {
+  id           String      @id @default(cuid())
+  number       Int         @unique @default(autoincrement())
+  createdAt    DateTime    @default(now())
+  status       OrderStatus @default(NEW)
+  customerName String
+  phone        String
+  area         String
+  address      String      @default("")
+  notes        String      @default("")
+  currency     String
+  subtotal     Int
+  deliveryFee  Int
+  total        Int
+  items        OrderItem[]
+  /// Set when a signed-in customer placed the order; guest orders leave it empty.
+  customerId   String?
+  customer     Customer?   @relation(fields: [customerId], references: [id], onDelete: SetNull)
+
+  @@index([createdAt])
+  @@index([customerId, createdAt])
+}
+
+/// Names and prices are copied at order time so later menu edits never change past orders.
+model OrderItem {
+  id           String @id @default(cuid())
+  orderId      String
+  order        Order  @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productName  String
+  variantLabel String
+  unitPrice    Int
+  quantity     Int
+  lineTotal    Int
+}
+
+model Admin {
+  id           String    @id @default(cuid())
+  username     String    @unique
+  passwordHash String
+  createdAt    DateTime  @default(now())
+  sessions     Session[]
+}
+
+model Session {
+  tokenHash String   @id
+  adminId   String
+  admin     Admin    @relation(fields: [adminId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+}
+
+/// A shopper's account. They sign up with a phone number, an email, or both.
+model Customer {
+  id           String            @id @default(cuid())
+  name         String
+  /// Digits only with country code, e.g. 211912345678, so "+211 912..." and "0912..." match.
+  phone        String?           @unique
+  /// Lower-case.
+  email        String?           @unique
+  passwordHash String
+  /// Delivery details remembered from the last order, used to fill in checkout.
+  area         String            @default("")
+  address      String            @default("")
+  createdAt    DateTime          @default(now())
+  sessions     CustomerSession[]
+  orders       Order[]
+}
+
+model CustomerSession {
+  tokenHash  String   @id
+  customerId String
+  customer   Customer @relation(fields: [customerId], references: [id], onDelete: Cascade)
+  expiresAt  DateTime
+}
+
+/// Store settings, one JSON row per key.
+model Setting {
+  key   String @id
+  value Json
+}
+
+/// Uploaded photos, stored in the database so they survive hosts without a permanent disk (e.g. Render free).
+model Upload {
+  /// File name as used in /uploads/<name>.
+  name      String   @id
+  type      String
+  data      Bytes
+  createdAt DateTime @default(now())
+}

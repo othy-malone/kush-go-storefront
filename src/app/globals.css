@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #f5f0ea;
+  --color-sand: #efe7dd;
+  --color-line: #e7dcd0;
+  --color-ink: #1c1517;
+  --color-muted: #6b5d5f;
+  --color-flame: #7b1530;
+  --color-flame-dark: #5e0f24;
+  --color-amber: #e8a93a;
+  --color-night: #1c1517;
+  --color-chip: rgb(255 255 255 / 0.6);
+  --font-display: var(--font-anton), "Arial Narrow", sans-serif;
+  --font-sans: var(--font-barlow), system-ui, sans-serif;
+}
+
+html {
+  scroll-padding-top: var(--header-height, 0px);
+  background: var(--color-cream);
+  color: var(--color-ink);
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Soft, blurred colour wash behind the whole shop: warm cream with faint amber
+   and burgundy light. Fixed so the glass panels have something to frost as the page scrolls. */
+.kg-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(60% 55% at 8% 18%, rgb(240 200 140 / 0.45), transparent 70%),
+    radial-gradient(50% 50% at 48% 6%, rgb(236 222 206 / 0.7), transparent 70%),
+    radial-gradient(45% 60% at 96% 30%, rgb(196 120 140 / 0.22), transparent 70%),
+    radial-gradient(55% 50% at 70% 92%, rgb(240 206 160 / 0.4), transparent 70%),
+    radial-gradient(45% 45% at 15% 88%, rgb(200 140 150 / 0.18), transparent 70%),
+    #f5f0ea;
+}
+
+/* Frosted glass panel: header, title card, forms. */
+@utility glass-panel {
+  border-radius: 24px;
+  border: 1px solid rgb(255 255 255 / 0.75);
+  background: rgb(255 255 255 / 0.48);
+  box-shadow:
+    0 12px 32px -14px rgb(60 25 32 / 0.22),
+    inset 0 1px 0 rgb(255 255 255 / 0.9);
+  -webkit-backdrop-filter: blur(20px) saturate(1.4);
+  backdrop-filter: blur(20px) saturate(1.4);
+}
+
+/* Same look without the blur, for things that repeat many times (product cards): blur is costly on phones,
+   and over the smooth backdrop it looks the same. */
+@utility glass-card {
+  border-radius: 24px;
+  border: 1px solid rgb(255 255 255 / 0.8);
+  background: rgb(255 255 255 / 0.58);
+  box-shadow:
+    0 12px 30px -16px rgb(60 25 32 / 0.25),
+    inset 0 1px 0 rgb(255 255 255 / 0.9);
+}
+
+@utility glass-input {
+  border-radius: 16px;
+  border: 1px solid rgb(255 255 255 / 0.85);
+  background: rgb(255 255 255 / 0.62);
+  box-shadow: inset 0 1px 3px rgb(60 25 32 / 0.08);
+}
+
+/* Burgundy pill button. */
+@utility flame-button {
+  background-image: linear-gradient(180deg, #942141, #7b1530 55%, #6a1129);
+  box-shadow:
+    0 8px 20px -8px rgb(123 21 48 / 0.55),
+    inset 0 1px 0 rgb(255 255 255 / 0.2);
+  transition: filter 150ms;
+  &:hover {
+    filter: brightness(1.05);
+  }
+  &:disabled {
+    background-image: none;
+    box-shadow: none;
+    filter: none;
+  }
+}
+
+/* Category bars scroll sideways on phones without a visible scrollbar. */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
